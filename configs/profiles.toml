@@ -1,0 +1,17 @@
+[smoke]
+sizes = [1000]
+seeds = [42]
+train = 24
+validation = 24
+
+[pilot]
+sizes = [20000, 50000]
+seeds = [42]
+train = 300
+validation = 100
+
+[full]
+sizes = [20000, 50000, 100000, 200000, 500000]
+seeds = [42, 123, 2026]
+train = 300
+validation = 0
